@@ -1,8 +1,8 @@
 import "./floating.css";
 
 export default function FloatingChat() {
-  const whatsappNumber = "918248590112"; 
-  const message = "Hello 24 Frames Photography, I'm looking for a premium photography session.";
+  const whatsappNumber = "918870955598"; 
+  const message = "Hello Rishi Photography, I'm looking for a premium photography session.";
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
   return (
